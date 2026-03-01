@@ -41,7 +41,7 @@ This can be implemented as a mocked Webhook, WebSocket event, or a simple email/
 
 ## Architecture Diagram
 
-![Kalpi Trade Execution Engine Architecture](/home/traderx/.cursor/projects/home-traderx-KalpiTradingEngine/assets/trade-execution-architecture.png)
+![Kalpi Trade Execution Engine Architecture](app/public/arch.png)
 
 ## High-Level Flow
 1. Client sends an execution request to `POST /api/v1/execute`.
